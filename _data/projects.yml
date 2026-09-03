@@ -20,7 +20,7 @@ sections:
         arrow: View on GitHub →
       - url: https://github.com/JeffSteinbok/jeffpardy
         external: true
-        icon_img: assets/images/jeffpardy-favicon.ico
+        icon_img: assets/images/jeffpardy-app-icon.png
         title: Jeffpardy
         desc: A trivia game platform built with TypeScript, inspired by the classic TV quiz show.
         arrow: View on GitHub →
