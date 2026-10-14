@@ -18,6 +18,18 @@ sections:
         title: hass-dreo
         desc: Dreo Smart Device Integration for Home Assistant. Control fans, air purifiers &amp; more.
         arrow: View on GitHub →
+      - url: https://jeffsteinbok.github.io/Hassonic-iOS/
+        external: true
+        icon_img: assets/images/hassonic-icon.png
+        title: Hassonic
+        desc: A native iPhone app for Home Assistant — music in every room, tappable room pictures, a TV remote and where everyone is, laid out in one YAML file.
+        arrow: Open the site →
+      - url: https://github.com/JeffSteinbok/hass-xfinityremote
+        external: true
+        icon_img: assets/images/hass-xfinityremote-icon.png
+        title: hass-xfinityremote
+        desc: Home Assistant integration that controls an Xfinity X1 box through the Xfinity web remote.
+        arrow: View on GitHub →
       - url: https://github.com/JeffSteinbok/jeffpardy
         external: true
         icon_img: assets/images/jeffpardy-app-icon.png
