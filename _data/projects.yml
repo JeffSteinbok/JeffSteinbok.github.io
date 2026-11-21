@@ -81,12 +81,6 @@ sections:
 
   - title: Other Projects / Work in Progress
     cards:
-      - url: https://github.com/JeffSteinbok/agenteye
-        external: true
-        icon_img: assets/images/agenteye-logo.png
-        title: Agent Eye
-        desc: Dashboard to track your currently running GitHub Copilot active and recent sessions.
-        arrow: View on GitHub →
       - url: https://github.com/JeffSteinbok/hass-uiprotectalarms
         external: true
         icon_emoji: 🔔
