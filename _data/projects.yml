@@ -54,6 +54,12 @@ sections:
         title: obsidian-onedrive
         desc: Sync your Obsidian vault with OneDrive Personal/Consumer.
         arrow: View on GitHub →
+      - url: https://github.com/JeffSteinbok/obsidian-github-copilot
+        external: true
+        icon_emoji: 🤖
+        title: obsidian-github-copilot
+        desc: GitHub Copilot chat and vault agent for Obsidian, with Copilot Fusion.
+        arrow: View on GitHub →
 
   - title: 🐙 OpenClaw / Octo
     intro: >
