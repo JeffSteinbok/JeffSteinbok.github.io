@@ -61,6 +61,12 @@ sections:
         title: obsidian-github-copilot
         desc: GitHub Copilot chat and vault agent for Obsidian, with Copilot Fusion.
         arrow: View on GitHub →
+      - url: https://jeffsteinbok.github.io/niimbot-labeler/
+        external: true
+        icon_emoji: 🖨️
+        title: NIIMBOT Labeler
+        desc: Design labels in your browser and print them over Bluetooth.
+        arrow: Open labeler →
 
   - title: 🐙 OpenClaw / Octo
     intro: >
