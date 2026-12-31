@@ -64,9 +64,9 @@ sections:
 
   - title: 🐙 OpenClaw / Octo
     intro: >
-      Jeff uses <strong style="color: #e6edf3;">Octo</strong> as his personal AI assistant, built on
-      <a href="https://openclaw.ai" style="color: #58a6ff;" target="_blank" rel="noopener noreferrer">OpenClaw</a>
-      and powered by <strong style="color: #e6edf3;">Carapace</strong> plugins.
+      Jeff uses <strong>Octo</strong> as his personal AI assistant, built on
+      <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer">OpenClaw</a>
+      and powered by <strong>Carapace</strong> plugins.
     cards:
       - url: carapace.html
         icon_img: assets/images/carapace.png
