@@ -18,6 +18,9 @@
   line-height: 1.6;
 }
 
+.section-intro strong { color: $heading; }
+.section-intro a { color: $accent; }
+
 /* Section spacing when stacked */
 .section-title + .section-title,
 .projects-grid + .section-title { margin-top: 2.5rem; }
