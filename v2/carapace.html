@@ -85,7 +85,7 @@ nav button[aria-pressed=true]{color:var(--accent);border-color:currentColor;font
 </head>
 <body>
 <header>
-  <a class="back" href="./">← Jeff Steinbok</a>
+  <a class="back" href="/v2/">← Jeff Steinbok</a>
   <div class="tools"><button id="theme" type="button" aria-label="Toggle theme"></button></div>
 </header>
 <main>
@@ -165,8 +165,8 @@ SECTIONS.forEach(sec => {
         ? '<span class="row-icon"><img class="pi-day" src="' + it.imgDay + '" alt=""/><img class="pi-night" src="' + it.imgNight + '" alt=""/></span>'
         : '<span class="row-icon">' + svgIcon(it.svg) + '</span>';
       const badge = it.npm
-        ? '<img class="npm-badge b-day" src="https://img.shields.io/npm/v/' + it.npm + '?style=flat-square&logo=npm&logoColor=f7faf9&labelColor=152f39&color=12695d" alt="npm version"/>'
-          + '<img class="npm-badge b-night" src="https://img.shields.io/npm/v/' + it.npm + '?style=flat-square&logo=npm&logoColor=fff4de&labelColor=263e5a&color=c97d4e" alt="npm version"/>'
+        ? '<img class="npm-badge b-day" src="https://img.shields.io/npm/v/' + it.npm + '?style=flat-square&logo=npm&logoColor=eef4f3&labelColor=314a52&color=5f8085" alt="npm version"/>'
+          + '<img class="npm-badge b-night" src="https://img.shields.io/npm/v/' + it.npm + '?style=flat-square&logo=npm&logoColor=dce6f0&labelColor=1d3044&color=455e78" alt="npm version"/>'
         : '';
       return '<a class="row" href="' + it.url + '" target="_blank" rel="noopener noreferrer">'
         + ico
