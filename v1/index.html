@@ -1,0 +1,18 @@
+---
+layout: page
+title: Jeff Steinbok
+hero_image: https://github.com/JeffSteinbok.png
+hero_image_class: avatar
+heading: Jeff Steinbok
+tagline: "Software engineering manager · Open-source builder · Home-automation tinkerer"
+---
+
+{% include social.html %}
+
+{% for section in site.data.projects.sections %}
+  <div class="section-title">{{ section.title }}</div>
+  {% if section.intro %}<p class="section-intro">{{ section.intro }}</p>{% endif %}
+  <div class="projects-grid">
+    {% for card in section.cards %}{% include card.html card=card %}{% endfor %}
+  </div>
+{% endfor %}

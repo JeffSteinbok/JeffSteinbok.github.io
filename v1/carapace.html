@@ -1,0 +1,16 @@
+---
+layout: page
+title: Carapace — OpenClaw Plugin Ecosystem
+hero_image: assets/images/carapace.png
+header_logo: assets/images/carapace.png
+heading: Carapace
+tagline: 'An SDK and a growing collection of plugins for <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer">OpenClaw</a> — a modular AI assistant framework that connects language models to real-world services.'
+---
+
+{% for section in site.data.carapace.sections %}
+  <div class="section-title">{{ section.title }}</div>
+  {% if section.desc %}<p class="section-desc">{{ section.desc }}</p>{% endif %}
+  <div class="projects-grid">
+    {% for card in section.cards %}{% include card.html card=card %}{% endfor %}
+  </div>
+{% endfor %}
